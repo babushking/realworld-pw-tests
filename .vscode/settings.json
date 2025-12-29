@@ -1,0 +1,27 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.prettierPath": "./node_modules/prettier",
+  "playwright.reuseBrowser": false,
+  "playwright.showTrace": false,
+  "playwright.testDir": "tests/playwright/specs",
+  "playwright.configFile": "playwright.config.js",
+  "terminal.integrated.fontFamily": "Consolas, 'Courier New', monospace",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.fontWeight": "normal",
+  "terminal.integrated.rendererType": "dom",
+  "terminal.integrated.smoothScrolling": false,
+  "terminal.integrated.letterSpacing": 0,
+  "terminal.integrated.lineHeight": 1,
+  "terminal.integrated.enablePersistentSessions": false,
+  "terminal.integrated.gpuAcceleration": "off",
+  "terminal.integrated.allowWorkspaceConfiguration": true,
+  "window.zoomLevel": 0,
+  "editor.fontLigatures": false
+}
